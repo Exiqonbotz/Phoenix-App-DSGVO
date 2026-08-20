@@ -3,471 +3,118 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Datenschutz (DSGVO) – Phoenix App</title>
-
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Datenschutzerklärung für die Phoenix App mit Informationen zu Accounts, Sessions, Push-Benachrichtigungen, Support, Bot-Chat, Pet-Funktionen und weiteren App-Funktionen.">
+  <title>Phoenix App – Datenschutzerklärung</title>
   <style>
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
-      background-color: #0f0f0f;
-      color: #f5f5f5;
-    }
-
-    .container {
-      max-width: 950px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-
-    h1,
-    h2 {
-      color: #ff8c42;
-    }
-
-    h1 {
-      margin: 0 0 10px;
-      font-size: 2rem;
-    }
-
-    h2 {
-      margin-top: 35px;
-      margin-bottom: 15px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-      font-size: 1.3rem;
-    }
-
-    p {
-      margin: 12px 0;
-    }
-
-    ul {
-      margin: 10px 0 10px 20px;
-      padding: 0;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    .app-name {
-      margin-bottom: 20px;
-      font-size: 1.05rem;
-    }
-
-    .intro {
-      margin-bottom: 30px;
-      color: #d9d9d9;
-    }
-
-    .contact {
-      margin-top: 10px;
-      padding: 15px;
-      border: 1px solid rgba(255, 140, 66, 0.25);
-      border-radius: 10px;
-      background: rgba(255, 140, 66, 0.08);
-    }
-
-    a {
-      color: #ffb173;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    strong {
-      color: #ffffff;
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        padding: 25px 16px;
-      }
-
-      h1 {
-        font-size: 1.7rem;
-      }
-
-      h2 {
-        font-size: 1.15rem;
-      }
-    }
+    :root{--accent:#ff8c42;--bg:#0f0f0f;--panel:#151515;--text:#f5f5f5;--muted:#c8c8c8;--border:rgba(255,255,255,.11)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+    .container{width:min(100% - 32px,1000px);margin:0 auto;padding:48px 0 64px}
+    header{margin-bottom:28px;padding-bottom:22px;border-bottom:1px solid var(--border)}
+    h1{margin:0 0 8px;color:var(--accent);font-size:clamp(2rem,5vw,3rem);line-height:1.1}
+    .subtitle{margin:0;color:var(--muted)} .updated{margin-top:10px;color:#9f9f9f;font-size:.92rem}
+    details.toc{margin:0 0 32px;border:1px solid var(--border);border-radius:14px;background:var(--panel);overflow:hidden}
+    details.toc summary{cursor:pointer;padding:14px 16px;color:var(--accent);font-weight:700}
+    details.toc ol{margin:0;padding:0 28px 18px 44px;columns:2;column-gap:32px}
+    details.toc li{margin:6px 0;break-inside:avoid} details.toc a{color:var(--muted);text-decoration:none} details.toc a:hover{color:var(--accent)}
+    section{scroll-margin-top:24px;padding:24px 0;border-bottom:1px solid var(--border)}
+    h2{margin:0 0 14px;color:var(--accent);font-size:1.28rem;line-height:1.35}
+    p{margin:10px 0} ul{margin:10px 0 14px 22px;padding:0} li{margin:6px 0}
+    a{color:#ffb173;text-decoration:none} a:hover{text-decoration:underline} strong{color:#fff}
+    .contact-card{margin:14px 0;padding:16px;border:1px solid rgba(255,140,66,.28);border-radius:12px;background:rgba(255,140,66,.08)}
+    footer{padding-top:28px;color:#8f8f8f;font-size:.9rem;text-align:center}
+    @media(max-width:720px){.container{width:min(100% - 24px,1000px);padding-top:28px}details.toc ol{columns:1}h2{font-size:1.15rem}}
   </style>
 </head>
-
 <body>
+<main class="container">
+  <header>
+    <h1>PHOENIX APP – DATENSCHUTZERKLÄRUNG</h1>
+    <p class="subtitle">Datenschutzerklärung für die Phoenix App</p>
+    <p class="updated">Stand: 20.08.2026</p>
+  </header>
 
-  <main class="container">
-
-    <h1>Datenschutz (DSGVO)</h1>
-
-    <p class="app-name">
-      <strong>Phoenix App</strong>
-    </p>
-
-    <div class="intro">
-      <p>
-        Diese Datenschutzerklärung informiert über Art, Umfang und Zweck
-        der Verarbeitung personenbezogener Daten bei der Nutzung der
-        Phoenix App.
-      </p>
-
-      <p>
-        Der Schutz personenbezogener Daten hat für das Phoenix Projekt
-        einen hohen Stellenwert. Die Verarbeitung erfolgt ausschließlich
-        im Rahmen der gesetzlichen Vorschriften der
-        Datenschutz-Grundverordnung (DSGVO).
-      </p>
-    </div>
-
-
-    <section>
-      <h2>1. Verantwortliche Stelle</h2>
-
-      <p>
-        Verantwortlich im Sinne der DSGVO ist:
-      </p>
-
-      <div class="contact">
-        <p>
-          <strong>Phoenix Projekt</strong><br>
-          Projektleitung: Exiqon
-        </p>
-
-        <p>
-          <strong>Kontakt:</strong><br>
-          <a href="mailto:phoenixgermanycontact@gmail.com">
-            phoenixgermanycontact@gmail.com
-          </a>
-        </p>
-      </div>
-    </section>
-
-
-    <section>
-      <h2>2. Allgemeine Grundsätze der Datenverarbeitung</h2>
-
-      <p>Wir verarbeiten personenbezogene Daten nur:</p>
-
-      <ul>
-        <li>soweit dies zur Bereitstellung der App erforderlich ist</li>
-        <li>zur Erfüllung von Nutzeranfragen</li>
-        <li>zur Gewährleistung der Systemsicherheit</li>
-        <li>
-          zur Verbesserung der Stabilität und Funktionalität der Dienste
-        </li>
-      </ul>
-
-      <p>
-        Eine Weitergabe personenbezogener Daten an Dritte erfolgt nur,
-        wenn:
-      </p>
-
-      <ul>
-        <li>eine gesetzliche Verpflichtung besteht</li>
-        <li>
-          dies zur Erbringung der angebotenen Dienste erforderlich ist
-        </li>
-        <li>eine ausdrückliche Einwilligung vorliegt</li>
-      </ul>
-    </section>
-
-
-    <section>
-      <h2>3. Datenverarbeitung beim Öffnen der App</h2>
-
-      <p>
-        Beim Start und der Nutzung der Phoenix App können technisch
-        notwendige Daten verarbeitet werden.
-      </p>
-
-      <p>Hierzu können gehören:</p>
-
-      <ul>
-        <li>IP-Adresse</li>
-        <li>Datum und Uhrzeit des Zugriffs</li>
-        <li>verwendetes Endgerät</li>
-        <li>Betriebssystem</li>
-        <li>App-Version</li>
-        <li>aufgerufene Funktionen</li>
-        <li>technische Server-Logdaten</li>
-      </ul>
-
-      <p>
-        Diese Daten dienen ausschließlich der Sicherheit, Stabilität und
-        Fehleranalyse des Systems.
-      </p>
-
-      <p>
-        <strong>Rechtsgrundlage:</strong><br>
-        Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse)
-      </p>
-    </section>
-
-
-    <section>
-      <h2>4. Registrierung und Benutzerkonten</h2>
-
-      <p>
-        Für die Nutzung bestimmter Funktionen der Phoenix App ist eine
-        Registrierung erforderlich.
-      </p>
-
-      <p>Dabei können folgende Daten verarbeitet werden:</p>
-
-      <ul>
-        <li>Benutzername</li>
-        <li>E-Mail-Adresse</li>
-        <li>verschlüsseltes Passwort</li>
-        <li>Rollen- und Berechtigungsinformationen</li>
-        <li>Kontoeinstellungen</li>
-      </ul>
-
-      <p>Diese Daten werden benötigt, um:</p>
-
-      <ul>
-        <li>Nutzerkonten zu verwalten</li>
-        <li>den Login zu ermöglichen</li>
-        <li>Funktionen innerhalb der App bereitzustellen</li>
-        <li>Zugriffsrechte zu steuern</li>
-      </ul>
-
-      <p>
-        <strong>Rechtsgrundlage:</strong><br>
-        Art. 6 Abs. 1 lit. b DSGVO
-      </p>
-    </section>
-
-
-    <section>
-      <h2>5. Team- und User-Dashboard</h2>
-
-      <p>
-        Innerhalb der App stehen verschiedene Funktionsbereiche zur
-        Verfügung, darunter:
-      </p>
-
-      <ul>
-        <li>User Dashboard</li>
-        <li>Team Dashboard</li>
-        <li>Bot-Verwaltung</li>
-        <li>Systemstatus</li>
-        <li>Supportbereich</li>
-      </ul>
-
-      <p>
-        In diesem Zusammenhang können personenbezogene Daten verarbeitet
-        werden, insbesondere:
-      </p>
-
-      <ul>
-        <li>Benutzerkontodaten</li>
-        <li>Rolleninformationen</li>
-        <li>Selfhosting-Anfragen</li>
-        <li>Support-Anfragen</li>
-        <li>Systembezogene Nutzungsdaten</li>
-      </ul>
-
-      <p>
-        Diese Daten werden ausschließlich zur Bereitstellung der
-        jeweiligen Funktionen verwendet.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>6. Support-System</h2>
-
-      <p>
-        Die Phoenix App enthält ein integriertes Supportsystem.
-      </p>
-
-      <p>
-        Wenn Nutzer Support-Anfragen stellen, können folgende Daten
-        verarbeitet werden:
-      </p>
-
-      <ul>
-        <li>Benutzername oder Account-ID</li>
-        <li>Nachrichteninhalt</li>
-        <li>Zeitpunkt der Anfrage</li>
-        <li>technische Zuordnungsinformationen</li>
-      </ul>
-
-      <p>
-        Diese Daten werden ausschließlich zur Bearbeitung der
-        Supportanfrage verwendet.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>7. Selfhosting-Anfragen</h2>
-
-      <p>
-        Über die Phoenix App können Nutzer Anfragen zur Nutzung oder zum
-        Hosting von Phoenix Bots stellen.
-      </p>
-
-      <p>Dabei können folgende Informationen verarbeitet werden:</p>
-
-      <ul>
-        <li>Benutzerkonto</li>
-        <li>technische Systeminformationen</li>
-        <li>Kommunikationsinhalte der Anfrage</li>
-      </ul>
-
-      <p>
-        Diese Daten werden ausschließlich zur Bearbeitung der jeweiligen
-        Anfrage genutzt.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>8. Push-Benachrichtigungen</h2>
-
-      <p>
-        Die Phoenix App kann Push-Benachrichtigungen versenden.
-      </p>
-
-      <p>Diese dienen beispielsweise zur Information über:</p>
-
-      <ul>
-        <li>Systemstatus</li>
-        <li>Supportantworten</li>
-        <li>sicherheitsrelevante Hinweise</li>
-        <li>Kontobenachrichtigungen</li>
-      </ul>
-
-      <p>
-        Für die Zustellung können technische Gerätekennungen verarbeitet
-        werden.
-      </p>
-
-      <p>
-        Push-Benachrichtigungen können jederzeit in den
-        Geräteeinstellungen deaktiviert werden.
-      </p>
-
-      <p>
-        <strong>Rechtsgrundlage:</strong><br>
-        Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)
-      </p>
-    </section>
-
-
-    <section>
-      <h2>9. Lokale Speicherung</h2>
-
-      <p>
-        Die App kann lokal auf dem Gerät gespeicherte Daten verwenden,
-        beispielsweise für:
-      </p>
-
-      <ul>
-        <li>Login-Sitzungen</li>
-        <li>App-Einstellungen</li>
-        <li>Sicherheitsfunktionen</li>
-      </ul>
-
-      <p>
-        Es werden keine Tracking-Technologien oder Nutzerprofile erstellt.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>10. Speicherdauer</h2>
-
-      <p>
-        Personenbezogene Daten werden nur so lange gespeichert, wie dies
-        für den jeweiligen Zweck erforderlich ist.
-      </p>
-
-      <p>
-        Sobald der Zweck der Speicherung entfällt oder gesetzliche
-        Aufbewahrungsfristen ablaufen, werden die Daten gelöscht.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>11. Rechte der betroffenen Personen</h2>
-
-      <p>
-        Nutzer haben folgende Rechte nach der DSGVO:
-      </p>
-
-      <ul>
-        <li>Recht auf Auskunft</li>
-        <li>Recht auf Berichtigung</li>
-        <li>Recht auf Löschung</li>
-        <li>Recht auf Einschränkung der Verarbeitung</li>
-        <li>Recht auf Datenübertragbarkeit</li>
-        <li>Recht auf Widerspruch gegen die Verarbeitung</li>
-        <li>Recht auf Widerruf einer Einwilligung</li>
-      </ul>
-
-      <p>
-        <strong>Kontakt zur Ausübung dieser Rechte:</strong><br>
-        <a href="mailto:phoenixgermanycontact@gmail.com">
-          phoenixgermanycontact@gmail.com
-        </a>
-      </p>
-    </section>
-
-
-    <section>
-      <h2>12. Beschwerderecht</h2>
-
-      <p>
-        Wenn Nutzer der Ansicht sind, dass die Verarbeitung ihrer
-        personenbezogenen Daten gegen die DSGVO verstößt, besteht das
-        Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren.
-      </p>
-    </section>
-
-
-    <section>
-      <h2>13. Datensicherheit</h2>
-
-      <p>
-        Wir setzen technische und organisatorische Maßnahmen ein, um
-        personenbezogene Daten vor:
-      </p>
-
-      <ul>
-        <li>Verlust</li>
-        <li>Manipulation</li>
-        <li>unbefugtem Zugriff</li>
-        <li>unberechtigter Offenlegung</li>
-      </ul>
-
-      <p>zu schützen.</p>
-    </section>
-
-
-    <section>
-      <h2>14. Änderungen der Datenschutzerklärung</h2>
-
-      <p>
-        Diese Datenschutzerklärung kann angepasst werden, wenn sich
-        technische oder rechtliche Anforderungen ändern.
-      </p>
-
-      <p>
-        Maßgeblich ist jeweils die aktuelle Version innerhalb der
-        Phoenix App.
-      </p>
-    </section>
-
-  </main>
+  <details class="toc">
+    <summary>Inhaltsverzeichnis</summary>
+    <ol>
+      <li><a href="#s1">Verantwortlicher</a></li><li><a href="#s2">Allgemeines</a></li><li><a href="#s3">Technische Verbindung zur Phoenix-Website</a></li><li><a href="#s4">Hosting – Hetzner</a></li><li><a href="#s5">Cloudflare und API-Zugriffe</a></li><li><a href="#s6">Datenverarbeitung beim Start und bei Nutzung der App</a></li><li><a href="#s7">Berechtigungen der Android-App</a></li><li><a href="#s8">Nutzerkonten und Login</a></li><li><a href="#s9">Team-, Owner-, Dev- und Admin-Zugänge</a></li><li><a href="#s10">Sessions und Cookies</a></li><li><a href="#s11">Lokale Speicherung auf dem Gerät</a></li><li><a href="#s12">Firebase Cloud Messaging und Push-Benachrichtigungen</a></li><li><a href="#s13">Kein Firebase Analytics und kein Crashlytics</a></li><li><a href="#s14">Guest-Modus und Guest-Chat</a></li><li><a href="#s15">Support-System</a></li><li><a href="#s16">Live-Support-Chat</a></li><li><a href="#s17">Team-Live-Chat</a></li><li><a href="#s18">Bot-Verknüpfung und Botverwaltung</a></li><li><a href="#s19">Bot-Chat</a></li><li><a href="#s20">Pet- und Spielfunktionen</a></li><li><a href="#s21">Pet-Hunt-Push-Benachrichtigungen</a></li><li><a href="#s22">Selfhosting-Anfragen</a></li><li><a href="#s23">Upload-Portal für Owner und Dev</a></li><li><a href="#s24">Dateiauswahl auf Android</a></li><li><a href="#s25">Empfänger personenbezogener Daten</a></li><li><a href="#s26">Drittlandübermittlungen</a></li><li><a href="#s27">Speicherdauer</a></li><li><a href="#s28">Logout</a></li><li><a href="#s29">Accountlöschung</a></li><li><a href="#s30">Datensicherheit</a></li><li><a href="#s31">Keine Werbe- oder Nutzeranalyse</a></li><li><a href="#s32">Rechte betroffener Personen</a></li><li><a href="#s33">Widerspruchsrecht</a></li><li><a href="#s34">Beschwerderecht</a></li><li><a href="#s35">Änderungen dieser Datenschutzerklärung</a></li><li><a href="#s36">Kontakt</a></li>
+    </ol>
+  </details>
 
+  <section id="s1"><h2>1. Verantwortlicher</h2><p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) für die in dieser Datenschutzerklärung beschriebene Verarbeitung ist:</p><div class="contact-card"><p><strong>Jonathan Pochert</strong><br>Künstlername: <strong>Exiqon</strong><br>c/o SourceArt<br>Fritz-Thiele-Straße 3<br>28279 Bremen-Obervieland<br>Deutschland</p><p>E-Mail:<br><a href="mailto:phoenixgermanycontact@gmail.com">phoenixgermanycontact@gmail.com</a></p></div><p>Diese Datenschutzerklärung betrifft die <strong>Phoenix App</strong> für Android.</p><p>Für die Phoenix-Website sowie den Phoenix WhatsApp Bot bestehen ergänzende bzw. gesonderte Datenschutzerklärungen.</p></section>
+
+  <section id="s2"><h2>2. Allgemeines</h2><p>Die Phoenix App stellt mobile Zugänge zu verschiedenen Phoenix-Funktionen bereit.</p><p>Hierzu gehören insbesondere:</p><ul><li>Gast- und Startbereich</li><li>Nutzer-Login</li><li>User-Dashboard</li><li>Team-, Owner-, Dev- und Admin-Bereiche</li><li>Supportfunktionen</li><li>Live-Support-Chat</li><li>Team-Live-Chat</li><li>Botstatus</li><li>Verwaltung verknüpfter Sessions</li><li>Bot-Neustartfunktionen</li><li>Selfhosting-Funktionen</li><li>Bot-Chat</li><li>Pet- und Spielfunktionen</li><li>Push-Benachrichtigungen</li><li>Upload-Funktionen für berechtigte Teammitglieder</li></ul><p>Die App ist technisch mit der Phoenix-Website bzw. deren Backend unter <strong>phoenixgermany.com</strong> verbunden. Ein wesentlicher Teil der in der App dargestellten oder eingegebenen Daten wird daher über die Phoenix-Website-Infrastruktur verarbeitet.</p><p>Personenbezogene Daten werden nur verarbeitet, soweit dies zur Bereitstellung der jeweiligen Funktionen, zur Verwaltung von Nutzerkonten, zur Sicherheit des Systems, zur Bearbeitung von Supportanfragen oder zur Erfüllung gesetzlicher Pflichten erforderlich ist.</p><p>Dabei gelten insbesondere die Grundsätze der Zweckbindung, Datenminimierung und Speicherbegrenzung.</p><p>Wesentliche Rechtsgrundlagen sind:</p><ul><li><strong>Art. 6 Abs. 1 lit. b DSGVO</strong> – soweit die Verarbeitung zur Bereitstellung einer vom Nutzer angeforderten Funktion oder zur Durchführung des Nutzungsverhältnisses erforderlich ist</li><li><strong>Art. 6 Abs. 1 lit. f DSGVO</strong> – insbesondere für IT-Sicherheit, Missbrauchsprävention, Fehleranalyse und stabilen Betrieb</li><li><strong>Art. 6 Abs. 1 lit. c DSGVO</strong> – soweit gesetzliche Verpflichtungen bestehen</li><li><strong>Art. 6 Abs. 1 lit. a DSGVO</strong> – soweit für einen bestimmten Verarbeitungsvorgang ausdrücklich eine Einwilligung eingeholt wird</li></ul></section>
+
+  <section id="s3"><h2>3. Technische Verbindung zur Phoenix-Website</h2><p>Die Phoenix App besitzt kein vollständig unabhängiges Backend.</p><p>Der zentrale Backend-Zugriff erfolgt über die Phoenix-Webinfrastruktur unter <strong>https://phoenixgermany.com/</strong>.</p><p>Die App kommuniziert über HTTPS mit den dort bereitgestellten API-Endpunkten.</p><p>Abhängig von der jeweils verwendeten Funktion können dabei insbesondere folgende Daten übertragen oder abgerufen werden:</p><ul><li>Nutzer- und Accountdaten</li><li>Sessioninformationen</li><li>Rollen und Berechtigungen</li><li>Phoenix-Account-Zuordnungen</li><li>Bot-Zuordnungen</li><li>Gruppeninformationen</li><li>Statusinformationen</li><li>Supportdaten</li><li>Chatdaten</li><li>Selfhosting-Daten</li><li>Pet- und Spielfunktionsdaten</li><li>Push-Gerätezuordnungen</li></ul><p>Die jeweilige Verarbeitung erfolgt nur, soweit sie für die angeforderte App-Funktion erforderlich ist.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO sowie für sicherheitsbezogene Verarbeitung Art. 6 Abs. 1 lit. f DSGVO.</p></section>
+
+  <section id="s4"><h2>4. Hosting – Hetzner</h2><p>Die für Phoenix verwendete Server- und Backend-Infrastruktur wird auf Servern der <strong>Hetzner Online GmbH</strong> betrieben.</p><p>Der verwendete Serverstandort befindet sich in <strong>Falkenstein, Deutschland</strong>.</p><p>Auf dieser Infrastruktur befinden sich insbesondere die für den Betrieb erforderlichen Website-Backend-Daten, API-Daten, Nutzer- und Accountdaten, Sessiondaten, Supportdaten, Bot-bezogenen Daten, App-bezogenen Backend-Daten, Datenbanken sowie System- und Sicherheitsdaten.</p><p>Hetzner wird zur sicheren und stabilen Bereitstellung der Phoenix-Infrastruktur eingesetzt.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO sowie hinsichtlich der Bereitstellung vom Nutzer angeforderter Phoenix-Funktionen Art. 6 Abs. 1 lit. b DSGVO.</p><p>Das berechtigte Interesse besteht im sicheren, stabilen und effizienten Betrieb der Phoenix-Infrastruktur.</p></section>
+
+  <section id="s5"><h2>5. Cloudflare und API-Zugriffe</h2><p>Soweit die Domain bzw. Webinfrastruktur von phoenixgermany.com über Cloudflare bereitgestellt oder geschützt wird, kann auch die Kommunikation zwischen App und Phoenix-Backend über entsprechende Cloudflare-Infrastruktur erfolgen.</p><p>Dabei können technisch insbesondere IP-Adresse, Datum und Uhrzeit, angeforderte Domain bzw. API-Ressource, technische HTTP-Informationen, Geräte- und Verbindungsinformationen sowie sicherheitsbezogene Verbindungsdaten verarbeitet werden.</p><p>Cloudflare wird insbesondere zur sicheren und performanten Bereitstellung der Phoenix-Infrastruktur sowie zur Abwehr von Angriffen eingesetzt.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO.</p></section>
+
+  <section id="s6"><h2>6. Datenverarbeitung beim Start und bei Nutzung der App</h2><p>Beim Start und bei Nutzung der Phoenix App werden technisch erforderliche Daten verarbeitet.</p><p>Hierzu können insbesondere IP-Adresse, Datum und Uhrzeit, verwendetes Endgerät, Betriebssystem, App-Version, aufgerufene Funktionen, API-Anfragen, Sessioninformationen und technisch erforderliche Serverinformationen gehören.</p><p>Diese Verarbeitung dient insbesondere der Bereitstellung der App, der Kommunikation mit dem Phoenix-Backend, der Systemsicherheit, der Fehlerbehandlung, der Missbrauchsprävention und dem stabilen Betrieb.</p><p>Die App verwendet im Release-Zustand kein BODY-Logging der HTTP-Kommunikation.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO sowie bei der Bereitstellung angeforderter Funktionen Art. 6 Abs. 1 lit. b DSGVO.</p></section>
+
+  <section id="s7"><h2>7. Berechtigungen der Android-App</h2><p>Die Phoenix App fordert nach aktuellem technischen Stand lediglich die für ihre Funktionen erforderlichen Android-Berechtigungen an.</p><ul><li><strong>INTERNET</strong> – für die Kommunikation mit dem Phoenix-Backend</li><li><strong>POST_NOTIFICATIONS</strong> – für Push-Benachrichtigungen</li></ul><p>Die App fordert nach aktuellem Stand keine allgemeinen Berechtigungen für Standort, Mikrofon, Kamera, Kontakte, Telefonanrufe oder breite Speicherzugriffe.</p><p>Dateien können bei entsprechenden App-Funktionen über die vom Android-System bereitgestellte Dokument- bzw. Dateiauswahl ausgewählt werden.</p></section>
+
+  <section id="s8"><h2>8. Nutzerkonten und Login</h2><p>Bestimmte Funktionen der Phoenix App setzen ein bestehendes Phoenix- bzw. Website-Nutzerkonto voraus.</p><p>Für den Nutzer-Login werden <strong>Benutzername und Passwort</strong> verwendet. Die Anmeldung erfolgt über das Phoenix-Website-Backend. Die App verwendet kein E-Mail-basiertes Login.</p><p>Abhängig vom Nutzerkonto können zusätzlich interne Website-User-ID, Phoenix-Account-ID, Accountstatus, Rollen, Berechtigungen, technisch erforderliche Bot- oder Account-Zuordnungen sowie Zeitpunkt bzw. Zustand der Session verarbeitet werden.</p><p>Passwörter werden serverseitig nicht für die dauerhafte Speicherung im Klartext vorgesehen. Für die Authentifizierung werden die vom Website-Backend vorgesehenen Sicherheitsmechanismen verwendet.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO. Sicherheitsbezogene Verarbeitung kann zusätzlich auf Art. 6 Abs. 1 lit. f DSGVO beruhen.</p></section>
+
+  <section id="s9"><h2>9. Team-, Owner-, Dev- und Admin-Zugänge</h2><p>Phoenix-Teammitglieder können abhängig von ihrer Rolle Zugriff auf gesonderte App-Bereiche erhalten.</p><p>Hierzu gehören insbesondere Team-Bereich, Owner-Bereich, Dev-Bereich, Admin-Funktionen, Team-Live-Chat, Systeminformationen, Botverwaltung und Upload-Funktionen.</p><p>Bei der Team-Registrierung kann zusätzlich ein Invite- bzw. Register-Token verarbeitet werden.</p><p>Dabei können insbesondere Benutzername, Account-Zuordnung, Rolle, Berechtigungen, Teamstatus, Sessioninformationen, Invite-/Register-Token und administrative Aktionen verarbeitet werden.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO sowie Art. 6 Abs. 1 lit. f DSGVO für sicherheits- und administrationsbezogene Verarbeitung.</p></section>
+
+  <section id="s10"><h2>10. Sessions und Cookies</h2><p>Die Phoenix App nutzt zur Authentifizierung die vom Phoenix-Website-Backend verwendeten Website-Sessions.</p><p>Hierfür können technisch erforderliche Cookies bzw. Sessioninformationen verarbeitet werden. Die App speichert hierfür Cookies persistent im lokalen App-Speicher.</p><p>Diese Sessioninformationen dienen insbesondere dazu, eingeloggte Nutzer wiederzuerkennen, geschützte Bereiche bereitzustellen, Rollen und Berechtigungen zu überprüfen, Nutzer- und Team-Sessions aufrechtzuerhalten und Session-basierte API-Aufrufe durchzuführen.</p><p>Beim Start der App kann geprüft werden, ob eine gültige Team-Session, Nutzer-Session oder keine aktive Anmeldung vorhanden ist. Beim Logout wird die jeweilige Session beendet.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO sowie für sicherheitsbezogene Verarbeitung Art. 6 Abs. 1 lit. f DSGVO.</p></section>
+
+  <section id="s11"><h2>11. Lokale Speicherung auf dem Gerät</h2><p>Die Phoenix App verwendet lokalen App-Speicher, insbesondere Android-SharedPreferences.</p><p>Dort können abhängig von der Nutzung insbesondere Session-Cookies, ausgewähltes Bot-Chat-Ziel, Chat-Hintergrund bzw. UI-Einstellungen, Guest-Chat-Token, Intro- bzw. Einführungsstatus und weitere technisch erforderliche App-Einstellungen gespeichert werden.</p><p>Diese Informationen werden zur Bereitstellung und Wiederherstellung der jeweiligen App-Funktion verwendet. Die App verwendet diese lokale Speicherung nicht zu Werbe- oder Trackingzwecken.</p><p>App-Backups sind im aktuellen technischen Stand deaktiviert.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO sowie Art. 6 Abs. 1 lit. f DSGVO für technische Sicherheits- und Stabilitätsfunktionen.</p></section>
+
+  <section id="s12"><h2>12. Firebase Cloud Messaging und Push-Benachrichtigungen</h2><p>Die Phoenix App verwendet <strong>Firebase Cloud Messaging (FCM)</strong> zur Zustellung von Push-Benachrichtigungen. Firebase Cloud Messaging ist ein Dienst von Google.</p><p>Die App verwendet Firebase nach aktuellem technischen Stand für Push-Benachrichtigungen, jedoch nicht für Firebase Analytics oder Firebase Crashlytics.</p><p>Bei Aktivierung bzw. Nutzung der Push-Funktion wird ein technisches FCM-Geräte-Token erzeugt. Dieses Token kann im Phoenix-Website-Backend in einer Push-Gerätezuordnung gespeichert werden.</p><p>Dabei können insbesondere FCM-Token, Zuordnung zum Nutzer bzw. zur App-Session, technischer Gerätestatus, Aktiv-/Inaktiv-Status des Push-Geräts und für die Push-Zustellung erforderliche technische Informationen verarbeitet werden.</p><p>Push-Benachrichtigungen können insbesondere für Supportantworten, Team-Chat-Nachrichten, Pet-Hunt-Ready-Benachrichtigungen und weitere funktionsbezogene Phoenix-Hinweise verwendet werden.</p><p>Beim Logout bzw. Push-Unregister wird die Push-Gerätezuordnung deaktiviert. Deaktivierte FCM-Tokens werden derzeit nicht zwingend unmittelbar physisch gelöscht. Bei vollständiger Löschung des zugehörigen Public-Users bzw. Nutzerkontos werden zugehörige Push-Gerätezuordnungen nach Maßgabe der implementierten Löschlogik entfernt.</p><p>Push-Benachrichtigungen können zusätzlich über die Android-Systemeinstellungen deaktiviert werden.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO, soweit eine Einwilligung zur Nutzung von Push-Benachrichtigungen erforderlich ist, sowie Art. 6 Abs. 1 lit. b DSGVO hinsichtlich ausdrücklich angeforderter kontobezogener Funktionen.</p></section>
+
+  <section id="s13"><h2>13. Kein Firebase Analytics und kein Crashlytics</h2><p>Die Phoenix App verwendet nach aktuellem technischen Stand kein Firebase Analytics, kein Firebase Crashlytics, keine Werbeplattform innerhalb der App und kein AdMob.</p><p>Die App erstellt daher über diese Dienste keine Werbe- oder klassischen App-Analyseprofile. Technisch erforderliche Server-, Session-, Sicherheits- und Funktionsdaten bleiben hiervon unberührt.</p></section>
+
+  <section id="s14"><h2>14. Guest-Modus und Guest-Chat</h2><p>Bestimmte Funktionen können ohne eingeloggtes Nutzerkonto verwendet werden.</p><p>Für Guest-Chat-Funktionen kann die App einen zufällig generierten Guest-Chat-Token verwenden. Dieser Token dient dazu, eine nicht eingeloggte Chat-Sitzung technisch einer bestehenden Konversation zuzuordnen.</p><p>Der Guest-Chat-Token kann lokal in der App gespeichert, an das Phoenix-Backend übertragen und serverseitig einer Guest-Konversation zugeordnet werden.</p><p>Bei Nutzung des Guest-Chats können insbesondere Guest-Chat-Token, Nachrichteninhalt, Zeitpunkt, technische Konversationszuordnung und technisch erforderliche Verbindungsinformationen verarbeitet werden.</p><p>Guest-Nachrichten werden serverseitig in der Support-Chat-Infrastruktur gespeichert. Die Speicherung besteht grundsätzlich bis zur Löschung der betreffenden Konversation bzw. bis zur vorgesehenen technischen Bereinigung.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO sowie Art. 6 Abs. 1 lit. f DSGVO für Sicherheit und Missbrauchsprävention.</p></section>
+
+  <section id="s15"><h2>15. Support-System</h2><p>Die Phoenix App enthält Supportfunktionen.</p><p>Bei Nutzung des Supports können insbesondere Benutzername bzw. Account-Zuordnung, Supportnachricht, Zeitpunkt, Bearbeitungsstatus, technische Konversationsinformationen und gegebenenfalls technisch erforderliche Kontaktinformationen verarbeitet werden.</p><p>Auf Supportdaten erhalten ausschließlich hierfür autorisierte Personen Zugriff, insbesondere der Betreiber und autorisierte Mitglieder des Phoenix-Supportteams.</p><p>Nachrichten werden serverseitig gespeichert. Geschlossene Supportvorgänge können entsprechend der implementierten Löschlogik gelöscht bzw. aus dem aktiven System entfernt werden.</p><p>Offene, inaktive oder technisch verwaiste Supportvorgänge werden nach aktuellem technischen Stand grundsätzlich spätestens nach <strong>30 Tagen Inaktivität</strong> bereinigt, soweit keine weitere Speicherung erforderlich ist.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO bei account- oder leistungsbezogenen Anfragen sowie Art. 6 Abs. 1 lit. f DSGVO bei allgemeinen Support-, Sicherheits- und Fehleranfragen.</p></section>
+
+  <section id="s16"><h2>16. Live-Support-Chat</h2><p>Die App kann einen Live-Support-Chat bereitstellen.</p><p>Dabei können insbesondere Nutzer- bzw. Guest-Zuordnung, Nachrichten, Zeitstempel, Bearbeitungsstatus, beteiligte Supportmitglieder und technische Chat-Zuordnungen verarbeitet werden.</p><p>Die Nachrichten werden serverseitig gespeichert. Geschlossene bzw. nicht mehr benötigte Chatvorgänge werden entsprechend der implementierten Löschlogik entfernt.</p><p>Inaktive offene Einträge werden grundsätzlich nach maximal <strong>30 Tagen Inaktivität</strong> bereinigt, soweit keine weitere Speicherung erforderlich ist.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO bzw. Art. 6 Abs. 1 lit. f DSGVO.</p></section>
+
+  <section id="s17"><h2>17. Team-Live-Chat</h2><p>Berechtigte Phoenix-Teammitglieder können über die App einen internen Team-Live-Chat verwenden.</p><p>Dabei können insbesondere Team-Account, Rolle bzw. Berechtigung, Nachrichteninhalt, Zeitstempel, technische Chat-Zuordnung und gegebenenfalls Push-Zuordnung verarbeitet werden.</p><p>Team-Chat-Nachrichten werden serverseitig gespeichert. Nicht mehr erforderliche, geschlossene oder inaktive Einträge können nach Maßgabe der implementierten Bereinigungslogik gelöscht werden.</p><p>Inaktive offene Einträge werden nach aktuellem technischen Stand grundsätzlich nach spätestens <strong>30 Tagen Inaktivität</strong> bereinigt.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO.</p></section>
+
+  <section id="s18"><h2>18. Bot-Verknüpfung und Botverwaltung</h2><p>Die App kann mit bestehenden Phoenix-Bot-Accounts bzw. zugeordneten Bots verbunden sein.</p><p>Dabei können insbesondere Website-User-ID, Phoenix-Account-ID, Bot-ID bzw. Bot-Zuordnung, technisch erforderliche Account-Zuordnungen, Botstatus, Sessioninformationen und ausgeführte Verwaltungsaktionen verarbeitet werden.</p><p>Berechtigte Nutzer können abhängig von ihrer Rolle bzw. Zuordnung bestimmte Botfunktionen verwalten, insbesondere die Anzeige verknüpfter Sessions, Botstatus, Neustart eines zugeordneten Bots und weitere Verwaltungsfunktionen.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO. Sicherheitsbezogene Protokollierung kann zusätzlich auf Art. 6 Abs. 1 lit. f DSGVO beruhen.</p></section>
+
+  <section id="s19"><h2>19. Bot-Chat</h2><p>Die Phoenix App kann eine Chatfunktion zur Kommunikation mit zugeordneten Phoenix-Bots bzw. Gruppen-Zielen bereitstellen.</p><p>Die App lädt hierfür mögliche Chat-Ziele vom Phoenix-Backend. Das ausgewählte Ziel kann lokal auf dem Gerät gespeichert werden.</p><p>Beim Senden können insbesondere Nutzer- bzw. Phoenix-Account-Zuordnung, Bot-Zuordnung, Ziel-ID, privates Bot- oder Gruppen-Ziel, Nachricht bzw. Command, Antwort des Bots, Zeitstempel und technisch erforderliche Kontextinformationen verarbeitet werden.</p><p>Bot-Chat-Nachrichten werden serverseitig nur temporär gespeichert. Die Standard-Speicherdauer beträgt nach aktuellem technischen Stand grundsätzlich etwa <strong>5 Minuten</strong>.</p><p>Anschließend werden die Bot-Chat-Konversationen und zugehörigen Nachrichten entsprechend der implementierten Bereinigungslogik entfernt. Die Funktion dient nicht der Erstellung eines dauerhaften Chatarchivs.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO.</p></section>
+
+  <section id="s20"><h2>20. Pet- und Spielfunktionen</h2><p>Die App kann Phoenix-Pet- und weitere spielbezogene Funktionen darstellen oder steuern.</p><p>Dabei können abhängig von der verwendeten Funktion insbesondere Phoenix-Account-Zuordnung, Pet-Daten, Pet-Level, Status- und Fortschrittsdaten, Combat Power, Feed-Status, Hunt-Status, Cooldowns und weitere unmittelbar funktionsbezogene Spieldaten verarbeitet werden.</p><p>Diese Daten werden über die Phoenix-Backend-API abgerufen bzw. verarbeitet und benötigt, damit die jeweilige Pet- oder Spielfunktion dauerhaft bereitgestellt werden kann.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO.</p></section>
+
+  <section id="s21"><h2>21. Pet-Hunt-Push-Benachrichtigungen</h2><p>Bei Nutzung entsprechender Pet-Funktionen kann die App eine Push-Benachrichtigung bereitstellen, sobald ein Pet-Hunt bzw. entsprechender Cooldown abgeschlossen ist.</p><p>Hierfür können insbesondere Account-Zuordnung, Pet-/Hunt-Status, technischer Ausführungszeitpunkt, Push-Gerätezuordnung und FCM-Token verarbeitet werden.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO sowie hinsichtlich der Push-Zustellung gegebenenfalls Art. 6 Abs. 1 lit. a DSGVO.</p></section>
+
+  <section id="s22"><h2>22. Selfhosting-Anfragen</h2><p>Über die Phoenix App können berechtigte Nutzer Selfhosting- bzw. Botbereitstellungsfunktionen nutzen.</p><p>Dabei können insbesondere Nutzerkonto, Phoenix-Account-Zuordnung, technische Systeminformationen, Angaben zur gewünschten Bot-Bereitstellung, Kommunikationsinhalte, Bearbeitungsstatus und administrative Informationen verarbeitet werden.</p><p>Die Verarbeitung dient ausschließlich der Prüfung, Bearbeitung und gegebenenfalls Durchführung der jeweiligen Anfrage.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO.</p><p>Nicht mehr erforderliche Anfragen werden nach Maßgabe der serverseitig implementierten Löschlogik entfernt.</p></section>
+
+  <section id="s23"><h2>23. Upload-Portal für Owner und Dev</h2><p>Berechtigte Owner- und Dev-Nutzer können über die App Dateien an die Phoenix-Infrastruktur übertragen. Die Funktion ist rollen- und berechtigungsbeschränkt.</p><p>Dabei können insbesondere Team- bzw. Nutzeraccount, Rolle bzw. Berechtigung, hochgeladene Datei, Dateiname, Dateigröße, Dateityp bzw. technische Dateiinformationen, Upload-Zeitpunkt und technische Zuordnung zur Upload-Aktion verarbeitet werden.</p><p>Die Upload-Funktion ist nicht auf einzelne Dateitypen beschränkt. Die technisch zulässige Dateigröße wird serverseitig begrenzt. Der Standardwert liegt nach aktuellem technischen Stand bei <strong>20 MB</strong>, kann jedoch serverseitig angepasst werden.</p><p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO.</p></section>
+
+  <section id="s24"><h2>24. Dateiauswahl auf Android</h2><p>Soweit die App für Upload- oder andere Funktionen eine Datei benötigt, wird hierfür die vom Android-System bereitgestellte Dokument- bzw. Dateiauswahl verwendet.</p><p>Die App fordert hierfür keine allgemeine umfassende Speicherberechtigung an. Die App erhält grundsätzlich nur Zugriff auf die vom Nutzer aktiv ausgewählte Datei bzw. die vom Betriebssystem hierfür freigegebene Ressource.</p></section>
+
+  <section id="s25"><h2>25. Empfänger personenbezogener Daten</h2><p>Personenbezogene Daten werden nicht ohne Rechtsgrundlage beliebig weitergegeben.</p><p>Abhängig von der verwendeten Funktion können insbesondere folgende Empfänger bzw. Kategorien von Empfängern beteiligt sein:</p><ul><li><strong>Hetzner Online GmbH</strong> – Server- und Hosting-Infrastruktur</li><li><strong>Cloudflare</strong> – Proxy-, Sicherheits- und Auslieferungsinfrastruktur</li><li><strong>Google / Firebase Cloud Messaging</strong> – bei Push-Benachrichtigungen</li><li><strong>Phoenix-Website-Backend</strong> – zur Bereitstellung der App-Funktionen</li><li><strong>Phoenix-Bot-Infrastruktur</strong> – bei Bot-, Gruppen-, Pet- oder Chatfunktionen</li><li><strong>autorisierte Phoenix-Teammitglieder</strong> – soweit Zugriff für Administration, Support, Sicherheit oder interne Teamfunktionen erforderlich ist</li></ul><p>Teammitglieder erhalten nur Zugriff auf die Daten, die sie für ihre jeweilige Aufgabe benötigen.</p></section>
+
+  <section id="s26"><h2>26. Drittlandübermittlungen</h2><p>Bei einzelnen externen Diensten kann eine Verarbeitung personenbezogener Daten außerhalb Deutschlands bzw. außerhalb des Europäischen Wirtschaftsraums nicht vollständig ausgeschlossen werden.</p><p>Dies kann insbesondere international tätige Anbieter wie Google bzw. Firebase betreffen.</p><p>Soweit personenbezogene Daten in ein Drittland übermittelt werden, richtet sich dies nach den jeweils anwendbaren gesetzlichen Voraussetzungen der Art. 44 ff. DSGVO, insbesondere einem Angemessenheitsbeschluss, geeigneten Garantien wie Standardvertragsklauseln oder einer sonstigen zulässigen gesetzlichen Grundlage.</p><p>Die eigentliche Phoenix-Serverinfrastruktur befindet sich in <strong>Falkenstein, Deutschland</strong>.</p></section>
+
+  <section id="s27"><h2>27. Speicherdauer</h2><p>Personenbezogene Daten werden grundsätzlich nur so lange gespeichert, wie sie für den jeweiligen Zweck erforderlich sind oder gesetzliche Pflichten eine weitere Speicherung verlangen.</p><ul><li><strong>Nutzer- und Accountdaten:</strong> grundsätzlich bis zur Accountlöschung bzw. bis sie nicht mehr erforderlich sind</li><li><strong>Sessions:</strong> bis zum Logout, Ablauf oder einer sicherheitsbedingten Beendigung</li><li><strong>lokale App-Einstellungen:</strong> bis zur Änderung, Löschung der App-Daten oder Deinstallation</li><li><strong>Guest-Chat-Token:</strong> solange dies zur Zuordnung der Guest-Konversation erforderlich ist bzw. bis die lokale Speicherung entfernt wird</li><li><strong>Guest-Chat-Nachrichten:</strong> bis zur Löschung der zugehörigen Konversation bzw. serverseitigen Bereinigung</li><li><strong>Supportdaten:</strong> bis zum Abschluss bzw. nach Maßgabe der serverseitigen Bereinigungslogik</li><li><strong>inaktive offene Support-/Chatvorgänge:</strong> grundsätzlich maximal 30 Tage Inaktivität</li><li><strong>Team-Live-Chat-Daten:</strong> bis zur Löschung bzw. vorgesehenen Bereinigung; inaktive offene Einträge grundsätzlich maximal 30 Tage</li><li><strong>Bot-Chat-Nachrichten:</strong> grundsätzlich etwa 5 Minuten</li><li><strong>FCM-/Push-Tokens:</strong> beim Logout deaktiviert; vollständige Entfernung insbesondere bei Löschung des zugehörigen Public-Users bzw. nach Maßgabe der implementierten Löschlogik</li><li><strong>Pet- und Spielfunktionsdaten:</strong> solange sie für den zugehörigen Phoenix-Account bzw. die jeweilige Funktion benötigt werden</li><li><strong>Selfhosting-Daten:</strong> bis sie für Bearbeitung und erforderliche Nachvollziehbarkeit nicht mehr benötigt werden</li><li><strong>hochgeladene Dateien:</strong> solange sie für den jeweiligen administrativen oder technischen Zweck erforderlich sind</li><li><strong>sicherheitsrelevante Daten:</strong> gegebenenfalls länger, soweit dies zur Abwehr konkreten Missbrauchs oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist</li></ul><p>Gesetzliche Aufbewahrungspflichten bleiben unberührt.</p></section>
+
+  <section id="s28"><h2>28. Logout</h2><p>Die App stellt Logout-Funktionen für Nutzer- und Team-Sessions bereit.</p><p>Beim Logout wird die jeweilige Backend-Session beendet. Vor bzw. im Zusammenhang mit dem Logout wird außerdem die aktive Push-Gerätezuordnung abgemeldet bzw. deaktiviert.</p><p>Ein Logout stellt keine vollständige Löschung des Phoenix-Nutzerkontos dar. Reguläre Accountdaten bleiben daher bestehen, soweit der Nutzer lediglich die aktive Sitzung beendet.</p></section>
+
+  <section id="s29"><h2>29. Accountlöschung</h2><p>Soweit ein Phoenix- bzw. Website-Nutzerkonto vollständig gelöscht wird, werden die zugehörigen regulären personenbezogenen Daten nach Maßgabe der implementierten Löschlogik entfernt.</p><p>Hierzu können insbesondere Nutzerprofil, Login- und Accountdaten, Sessions, App-/Account-Verknüpfungen, Push-Gerätezuordnungen, Supportdaten, Guest- bzw. accountbezogene Chatzuordnungen, Bot-Verknüpfungen, Selfhosting-Daten und weitere unmittelbar accountbezogene App-Daten gehören.</p><p>Eine Löschung eines Website- bzw. App-Nutzerkontos führt nicht automatisch zwingend zur Löschung sämtlicher Daten eines separat bestehenden Phoenix-Bot-Accounts. Hierfür gelten ergänzend die Löschfunktionen und Datenschutzerklärung des Phoenix WhatsApp Bots.</p><p>Daten, die aufgrund gesetzlicher Verpflichtungen oder zur Verteidigung von Rechtsansprüchen weiterhin benötigt werden, können im erforderlichen Umfang bestehen bleiben.</p></section>
+
+  <section id="s30"><h2>30. Datensicherheit</h2><p>Phoenix setzt technische und organisatorische Sicherheitsmaßnahmen ein, um personenbezogene Daten vor Verlust, unbefugtem Zugriff, Veränderung und Missbrauch zu schützen.</p><p>Hierzu gehören nach aktuellem technischen Stand insbesondere:</p><ul><li>verschlüsselte HTTPS-Kommunikation zwischen App und Backend</li><li>deaktivierter Klartext-Netzwerkverkehr</li><li>deaktivierte Android-App-Backups</li><li>kein Logging vollständiger HTTP-Request- oder Response-Bodies im Release-Zustand</li><li>serverseitige Authentifizierung</li><li>rollenbasierte Zugriffskontrollen</li><li>Session-basierte Zugriffskontrolle</li><li>eingeschränkte Team- und Admin-Berechtigungen</li><li>zeitlich begrenzte Speicherung temporärer Bot-Chats</li><li>automatische Bereinigung inaktiver Support- und Chatvorgänge</li><li>Zugriffsbeschränkungen für administrative Funktionen</li><li>serverseitige Sicherheitsmaßnahmen</li></ul><p>Absolute Sicherheit elektronischer Systeme kann nicht garantiert werden.</p></section>
+
+  <section id="s31"><h2>31. Keine Werbe- oder Nutzeranalyse</h2><p>Die Phoenix App verwendet nach aktuellem technischen Stand keine Werbenetzwerke, kein Google AdMob, kein Firebase Analytics, kein Firebase Crashlytics und keine klassischen Tracking-Dienste zur Erstellung von Werbeprofilen.</p><p>Es erfolgt keine Nutzung der App zu personalisierter Werbung oder zum kommerziellen Tracking des Nutzerverhaltens. Technische Sicherheits-, Session-, Backend- und Funktionsdaten bleiben hiervon unberührt.</p></section>
+
+  <section id="s32"><h2>32. Rechte betroffener Personen</h2><p>Betroffene Personen haben nach Maßgabe der gesetzlichen Voraussetzungen insbesondere folgende Rechte:</p><ul><li><strong>Auskunft</strong> nach Art. 15 DSGVO</li><li><strong>Berichtigung</strong> nach Art. 16 DSGVO</li><li><strong>Löschung</strong> nach Art. 17 DSGVO</li><li><strong>Einschränkung der Verarbeitung</strong> nach Art. 18 DSGVO</li><li><strong>Datenübertragbarkeit</strong> nach Art. 20 DSGVO</li><li><strong>Widerspruch</strong> nach Art. 21 DSGVO</li></ul><p>Soweit eine Verarbeitung auf einer Einwilligung beruht, kann diese nach Art. 7 Abs. 3 DSGVO jederzeit mit Wirkung für die Zukunft widerrufen werden.</p><p>Anfragen können an <a href="mailto:phoenixgermanycontact@gmail.com">phoenixgermanycontact@gmail.com</a> gerichtet werden.</p><p>Zur Verhinderung unbefugter Auskunft, Änderung oder Löschung kann eine angemessene Identitätsprüfung verlangt werden.</p></section>
+
+  <section id="s33"><h2>33. Widerspruchsrecht</h2><p>Soweit personenbezogene Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeitet werden, kann nach Maßgabe von Art. 21 DSGVO aus Gründen, die sich aus der besonderen Situation der betroffenen Person ergeben, Widerspruch gegen die Verarbeitung eingelegt werden.</p><p>Phoenix verarbeitet die betreffenden Daten anschließend nicht weiter, sofern keine zwingenden schutzwürdigen Gründe für die Verarbeitung bestehen, welche die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen dient.</p></section>
+
+  <section id="s34"><h2>34. Beschwerderecht</h2><p>Betroffene Personen haben nach Art. 77 DSGVO das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren, wenn sie der Ansicht sind, dass die Verarbeitung ihrer personenbezogenen Daten gegen die DSGVO verstößt.</p><p>Das Beschwerderecht besteht insbesondere bei einer Datenschutzaufsichtsbehörde am gewöhnlichen Aufenthaltsort, am Arbeitsplatz oder am Ort des mutmaßlichen Verstoßes.</p></section>
+
+  <section id="s35"><h2>35. Änderungen dieser Datenschutzerklärung</h2><p>Diese Datenschutzerklärung kann angepasst werden, wenn sich Funktionen der Phoenix App, eingesetzte Technologien, Backend-Strukturen, Dienstleister, Speicherfristen oder rechtliche Anforderungen ändern.</p><p>Bei wesentlichen Änderungen der Datenverarbeitung werden betroffene Nutzer in geeigneter Weise informiert.</p><p>Soweit für einen neuen Verarbeitungsvorgang eine Einwilligung erforderlich ist, wird diese gesondert eingeholt.</p></section>
+
+  <section id="s36"><h2>36. Kontakt</h2><p>Datenschutzanfragen können gerichtet werden an:</p><div class="contact-card"><p><strong>Jonathan Pochert</strong><br>Künstlername: <strong>Exiqon</strong><br>c/o SourceArt<br>Fritz-Thiele-Straße 3<br>28279 Bremen-Obervieland<br>Deutschland</p><p>E-Mail:<br><a href="mailto:phoenixgermanycontact@gmail.com">phoenixgermanycontact@gmail.com</a></p></div><p><strong>Letzte Aktualisierung: 20.08.2026</strong></p></section>
+
+  <footer>&copy; 2026 Phoenix Bot Projekt</footer>
+</main>
 </body>
 </html>
